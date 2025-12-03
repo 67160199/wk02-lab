@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <!-- Meta tags สำหรับ SEO -->
+    <meta
+      name="description"
+      content="Portfolio ส่วนตัวของ [Watcharapong Kamnuengkan] แสดงผลงานและทักษะด้านเว็บดีไซน์และการพัฒนาเว็บ"
+    />
+    <meta
+      name="keywords"
+      content="Portfolio, เว็บดีไซน์, Frontend, HTML5, CSS3, JavaScript"
+    />
+    <meta name="author" content="Watcharapong" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <h1>My Portfolio</h1>
+      <nav>
+        <ul>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Main content -->
+    <main>
+      <!-- About Section -->
+      <section id="about">
+        <h2>About Me</h2>
+        <!-- รูปภาพ responsive -->
+        <picture>
+          <source srcset="kanyepong.jpg" type="image/webp" />
+          <source srcset="kanyepong.jpg" type="image/jpeg" />
+          <img src="kanyepong.jpg" alt="รูปตัวเอง" width="200" />
+        </picture>
+
+        <p>
+          สวัสดีครับ ผมนายวัชระพงษ์ คำนึงการ เป็นนักศึกษามหาวิทยาลัยบูรพา
+          คณะวิทยาการสารสนเทศ สาขาวิชาเทคโนโลยีสารสนเทศเพื่ออุตสาหกรรมดิจิทัล
+          ชั้นปีที่ 2 ผมเป็นนักพัฒนา เว็บดีไซน์ และถนัดในเรื่อง HTML , CSS ,
+          JavaScript
+        </p>
+
+        <!-- Skills Table -->
+        <h3>Skills</h3>
+        <table border="1">
+          <thead>
+            <tr>
+              <th>Skill</th>
+              <th>Level</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>HTML5</td>
+              <td>Advanced</td>
+            </tr>
+            <tr>
+              <td>CSS3</td>
+              <td>Advanced</td>
+            </tr>
+            <tr>
+              <td>JavaScript</td>
+              <td>Intermediate</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Portfolio Section -->
+      <section id="portfolio">
+        <h2>Portfolio</h2>
+        <figure>
+          <img src="ร้านค้า.jpg" alt="Project 1" width="300" />
+          <figcaption>Project 1: เว็บไซต์ร้านค้าออนไลน์</figcaption>
+        </figure>
+        <figure>
+          <img
+            src="เว็บไซต์สำหรับบล็อกส่วนตัว.jpg"
+            alt="Project 2"
+            width="300"
+          />
+          <figcaption>Project 2: เว็บไซต์สำหรับบล็อกส่วนตัว</figcaption>
+        </figure>
+        <figure>
+          <img
+            src="17A56FF1-6266-4706-A4AE-FFFCE04016FD.jpeg"
+            alt="Project 3"
+            width="300"
+          />
+          <figcaption>Project 3: เว็บแอปพลิเคชันจัดการงาน</figcaption>
+        </figure>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact">
+        <h2>Contact Me</h2>
+        <form action="#" method="post">
+          <label for="name">ชื่อ:</label><br />
+          <input type="text" id="name" name="name" required /><br /><br />
+
+          <label for="email">อีเมล:</label><br />
+          <input type="email" id="email" name="email" required /><br /><br />
+
+          <label for="message">ข้อความ:</label><br />
+          <textarea id="message" name="message" rows="5" required></textarea
+          ><br /><br />
+
+          <button type="submit">ส่งข้อความ</button>
+        </form>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2025 [watcharapong]. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
